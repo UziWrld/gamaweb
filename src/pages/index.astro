@@ -29,7 +29,7 @@ const interiorPhoto = GALLERY[1];
           Chatarrería en Bucaramanga <span class="text-copper-400 block sm:inline sm:ml-2">a precio del día</span>
         </h1>
         <p class="mt-4 max-w-xl text-base sm:text-lg text-white/85 leading-relaxed">
-          Compramos cobre, aluminio, hierro, bronce, baterías y electrodomésticos. <strong>Pesaje a la vista</strong> y pago 100 % en efectivo al instante.
+          ¿Buscas dónde vender chatarra o metales? Compramos cobre, aluminio, hierro, acero inoxidable, bronce, baterías y electrodomésticos. <strong>Pesaje a la vista</strong> y pago en efectivo al instante.
         </p>
         
         <div class="mt-5 flex flex-wrap items-center gap-3">
@@ -352,8 +352,8 @@ const interiorPhoto = GALLERY[1];
     <div>
       <h2 id="ubicacion" class="text-4xl text-brand-900 sm:text-5xl">Dónde estamos en Bucaramanga</h2>
       <address class="mt-4 not-italic text-lg">
-        <p class="font-bold text-brand-900">{SITE.address.street}</p>
-        <p class="text-ink/80">{SITE.city}, {SITE.region}</p>
+        <p class="font-bold text-brand-900">{SITE.address.street}{SITE.address.neighborhood && ` · Barrio ${SITE.address.neighborhood}`}</p>
+        <p class="text-ink/80">{SITE.city}, {SITE.region} (cerca al Centro)</p>
         <div class="mt-4 border-t border-brand-100 pt-3 text-sm">
           <p class="font-bold text-brand-900">Horario de atención:</p>
           {SITE.hours.map((h) => <p class="mt-0.5 text-ink/80">{h.label}: {h.display}</p>)}

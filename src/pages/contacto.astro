@@ -22,7 +22,7 @@ const siteUrl = Astro.site!.origin;
     <div>
       <h2 class="text-4xl text-brand-900">Dónde encontrarnos</h2>
       <address class="mt-4 text-lg not-italic">
-        <p class="font-bold text-brand-900">{SITE.address.street}</p>
+        <p class="font-bold text-brand-900">{SITE.address.street}{SITE.address.neighborhood && ` · Barrio ${SITE.address.neighborhood}`}</p>
         <p class="text-ink/80">{SITE.city}, {SITE.region}</p>
       </address>
 
