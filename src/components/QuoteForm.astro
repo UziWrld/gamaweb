@@ -44,6 +44,7 @@ import { waLink, generalMessage } from '../lib/whatsapp';
         if (pickup) parts.push('con recolección');
         text = `Hola ${form.dataset.brand}, tengo ${mat} (${parts.join(', ')}) para vender y quisiera saber el precio de hoy.`;
       }
+      link.dataset.material = String(mat);
       link.href = `https://wa.me/${form.dataset.wa}?text=${encodeURIComponent(text)}`;
     };
     form.addEventListener('input', update);

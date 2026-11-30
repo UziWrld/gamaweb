@@ -46,9 +46,20 @@ const faqs = [
 
     <section aria-labelledby="zonas">
       <h2 id="zonas" class="text-4xl text-brand-900">Zonas de cobertura</h2>
-      <ul class="mt-5 grid grid-cols-2 gap-2.5 sm:max-w-md">
-        {SITE.pickup.zones.map((z) => <li class="rounded-lg border border-brand-800 bg-brand-900 px-4 py-2.5 font-bold text-sm text-white text-center">{z}</li>)}
-      </ul>
+      <p class="mt-2 text-sm text-ink/75">Programamos vehículo de carga a partir de {SITE.pickup.minKg} kg en todo el área metropolitana de Bucaramanga ({SITE.pickup.noFreightNote.replace(/\.$/, '').toLowerCase()}):</p>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        {[
+          ['Bucaramanga', 'Barrios del Centro, Girardot, Alarcón, Cabecera, Provenza, Real de Minas y zona industrial de Chimitá/Quebradaseca.'],
+          ['Floridablanca', 'Talleres, obras y conjuntos en Cañaveral, Lagos, Zapamanga, La Cumbre y casco antiguo.'],
+          ['Girón', 'Parques industriales, bodegas de Chimitá, zona franca, talleres mecánicos y fincas cercanas.'],
+          ['Piedecuesta', 'Obras civiles, talleres metalmecánicos, bodegas de la autopista y fincas de la zona.'],
+        ].map(([city, detail]) => (
+          <div class="rounded-xl border border-brand-800 bg-brand-900 p-4 text-white">
+            <h3 class="text-lg font-extrabold text-copper-400">{city}</h3>
+            <p class="mt-1 text-xs text-white/80 leading-relaxed">{detail}</p>
+          </div>
+        ))}
+      </div>
 
       <h2 class="mt-10 text-4xl text-brand-900">Qué enviar por WhatsApp para cotizar rápido</h2>
       <ul class="mt-4 space-y-2 text-ink/85">

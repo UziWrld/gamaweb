@@ -22,9 +22,8 @@ const props = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <SEO {...props} />
-    <!-- Google Tag (gtag.js) y Google Tag Manager -->
+    <!-- Google Analytics 4 -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HMGW9R9YL2"></script>
-    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQ5CSF2Q"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -33,8 +32,6 @@ const props = Astro.props;
     </script>
   </head>
   <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ5CSF2Q" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-copper-500 focus:px-4 focus:py-2 focus:font-bold focus:text-brand-950">Saltar al contenido</a>
     <Header />
     <main id="contenido"><slot /></main>
@@ -51,21 +48,25 @@ const props = Astro.props;
 
         if (link.href.indexOf('wa.me') !== -1 || link.href.indexOf('whatsapp.com') !== -1) {
           var isQuoteForm = link.id === 'quote-link' || !!link.closest('#quote-form');
-          var label = (link.textContent || '').trim();
+          var material = link.dataset.material || '';
+          var source = link.dataset.track || (isQuoteForm ? 'formulario_cotizacion' : (link.textContent || '').trim());
+          var label = material ? (source + ' - ' + material) : source;
           window.gtag('event', 'generate_lead', {
             event_category: 'conversion',
-            event_label: isQuoteForm ? 'formulario_cotizacion' : label,
+            event_label: label,
+            material: material || 'general',
             transport_type: 'beacon'
           });
           window.gtag('event', 'click_whatsapp', {
             link_text: label,
+            material: material || 'general',
             is_quote_form: isQuoteForm,
             transport_type: 'beacon'
           });
         } else if (link.href.indexOf('google.com/maps') !== -1 || link.href.indexOf('maps.app.goo.gl') !== -1) {
           window.gtag('event', 'click_como_llegar', {
             event_category: 'engagement',
-            event_label: (link.textContent || '').trim(),
+            event_label: link.dataset.track || (link.textContent || '').trim(),
             transport_type: 'beacon'
           });
         } else if (link.href.indexOf('tel:') === 0) {
@@ -79,4 +80,3 @@ const props = Astro.props;
     </script>
   </body>
 </html>
-

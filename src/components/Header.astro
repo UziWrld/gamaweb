@@ -16,7 +16,7 @@ const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
     </nav>
 
     <div class="flex items-center gap-2.5">
-      <a href={waLink(priceListMessage())} target="_blank" rel="noopener noreferrer" class="btn btn-primary hidden md:inline-flex !px-4 !py-2 text-sm font-extrabold whitespace-nowrap">
+      <a href={waLink(priceListMessage())} data-track="header_cotizar" target="_blank" rel="noopener noreferrer" class="btn btn-primary hidden md:inline-flex !px-4 !py-2 text-sm font-extrabold whitespace-nowrap">
         <span>Cotizar mi material</span>
       </a>
       <details class="relative md:hidden">

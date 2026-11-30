@@ -7,6 +7,10 @@ export const PAGES = {
     title: 'Compra de Metales en Bucaramanga: Cobre, Aluminio y Hierro',
     description: 'Compramos todo tipo de metales en Bucaramanga: cobre, bronce, aluminio, hierro, acero, plomo, baterías y electrodomésticos. Cotiza por WhatsApp.',
   },
+  preciosHoy: {
+    title: 'Precio de la Chatarra Hoy en Bucaramanga | Chatarrería Gama',
+    description: 'Consulta el precio de la chatarra hoy en Bucaramanga: cobre, aluminio, hierro, bronce y baterías. Pide el valor del día por WhatsApp.',
+  },
   recoleccion: {
     title: 'Recolección de Chatarra a Domicilio en Bucaramanga',
     description: 'Recolección de chatarra a domicilio en Bucaramanga desde 300 kg. Escríbenos por WhatsApp, coordinamos la visita y te cotizamos el material.',

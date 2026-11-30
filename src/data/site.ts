@@ -41,6 +41,7 @@ export const SITE = {
 
 export const NAV = [
   { href: '/materiales/', label: 'Materiales' },
+  { href: '/precio-chatarra-hoy-bucaramanga/', label: 'Precios hoy' },
   { href: '/recoleccion-de-chatarra/', label: 'Recolección' },
   { href: '/empresas/', label: 'Empresas' },
   { href: '/contacto/', label: 'Contacto' },

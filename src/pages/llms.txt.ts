@@ -29,7 +29,8 @@ ${MATERIALS.map((m) => `- [${m.name}](${o}/materiales/${m.slug}/): ${m.items.joi
 ## Páginas principales
 - [Inicio](${o}/): resumen del servicio.
 - [Materiales que compramos](${o}/materiales/): catálogo completo.
-- [Recolección de chatarra a domicilio](${o}/recoleccion-de-chatarra/): cobertura y proceso.
+- [Precio de la chatarra hoy en Bucaramanga](${o}/precio-chatarra-hoy-bucaramanga/): cómo se cotiza el kilo hoy por material.
+- [Recolección de chatarra a domicilio](${o}/recoleccion-de-chatarra/): cobertura en Bucaramanga, Floridablanca, Girón y Piedecuesta.
 - [Empresas](${o}/empresas/): venta de excedentes y chatarra acumulada.
 - [Contacto y ubicación](${o}/contacto/): dirección, horarios y WhatsApp.
 
