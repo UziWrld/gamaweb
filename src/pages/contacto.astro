@@ -13,7 +13,7 @@ const siteUrl = Astro.site!.origin;
 <Layout {...PAGES.contacto} jsonLd={[businessSchema(siteUrl), breadcrumbSchema(siteUrl, [{ name: 'Contacto', path: '/contacto/' }])]}>
   <section class="hero-bg text-white">
     <div class="container-x py-14 sm:py-20">
-      <h1 class="max-w-4xl text-5xl sm:text-6xl">Chatarrería Gama Metales: ubicación, horarios y contacto en <span class="text-copper-500">Bucaramanga</span></h1>
+      <h1 class="max-w-4xl text-5xl sm:text-6xl">Chatarrería Gama: ubicación, horarios y contacto en <span class="text-copper-500">Bucaramanga</span></h1>
     </div>
     <div class="hazard" aria-hidden="true"></div>
   </section>
@@ -32,7 +32,7 @@ const siteUrl = Astro.site!.origin;
         href={SITE.mapsUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Abrir ruta hacia Chatarrería Gama Metales en Google Maps"
+        aria-label="Abrir ruta hacia Chatarrería Gama en Google Maps"
       >
         <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polygon points="3 11 22 2 13 21 11 13 3 11" />
@@ -69,7 +69,7 @@ const siteUrl = Astro.site!.origin;
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             class="aspect-[4/3] w-full flex-1 min-h-[220px]"
-            title="Ubicación de Chatarrería Gama Metales en Google Maps"
+            title="Ubicación de Chatarrería Gama en Google Maps"
           ></iframe>
           <div class="p-3 bg-brand-900 text-white flex items-center justify-between gap-2 text-xs font-semibold min-h-[44px]">
             <span>Mapa en Google</span>
@@ -97,7 +97,7 @@ const siteUrl = Astro.site!.origin;
 
       <h2 class="mt-10 text-4xl text-brand-900">Horario de atención</h2>
       <table class="mt-4 w-full max-w-md text-left">
-        <caption class="sr-only">Horario de atención de Gama Metales</caption>
+        <caption class="sr-only">Horario de atención de Chatarrería Gama</caption>
         <tbody>
           {SITE.hours.map((h) => <tr class="border-b border-brand-100"><th scope="row" class="py-2 pr-4 font-semibold whitespace-nowrap">{h.label}</th><td class="py-2">{h.display}</td></tr>)}
         </tbody>

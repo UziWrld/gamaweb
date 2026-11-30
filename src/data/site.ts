@@ -1,8 +1,8 @@
 export const SITE = {
-  name: 'Gama Metales',
+  name: 'Chatarrería Gama',
   slogan: 'Compra de metales y chatarra en Bucaramanga con pesaje a la vista.',
   description:
-    'Chatarrería Gama Metales en Bucaramanga con más de 20 años de trayectoria. Precios competitivos del día en cobre, aluminio, hierro, bronce y baterías.',
+    'Chatarrería Gama en Bucaramanga con más de 20 años de trayectoria. Precios competitivos del día en cobre, aluminio, hierro, bronce y baterías.',
   lang: 'es-CO',
   locale: 'es_CO',
   city: 'Bucaramanga',

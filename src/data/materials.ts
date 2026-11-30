@@ -50,10 +50,10 @@ export const MATERIALS: Material[] = [
     number: '29',
     priority: 1,
     image: cobreImg,
-    imageAlt: 'Bobinas de cable de cobre limpio y brillante recibido en Gama Metales Bucaramanga',
+    imageAlt: 'Bobinas de cable de cobre limpio y brillante recibido en Chatarrería Gama Bucaramanga',
     short: 'Tubería, cable pelado brillante, cable encauchetado y cobre mixto. Cotización del día según calidad.',
-    metaTitle: 'Compra de Cobre en Bucaramanga | Gama Metales',
-    metaDescription: 'Compra de cobre en Bucaramanga: cobre brillante, 1B y mixto. Cotiza por WhatsApp con tu peso y fotos y vende hoy en Gama Metales.',
+    metaTitle: 'Compra de Cobre en Bucaramanga | Chatarrería Gama',
+    metaDescription: 'Compra de cobre en Bucaramanga: cobre brillante, 1B y mixto. Cotiza por WhatsApp con tu peso y fotos y vende hoy en Chatarrería Gama.',
     items: [
       'Cobre brillante (cable eléctrico pelado, limpio y sin barniz)',
       'Cobre 1B o primera (tubería de agua o gas libre de soldaduras)',
@@ -124,7 +124,7 @@ export const MATERIALS: Material[] = [
     image: aluminioImg,
     imageAlt: 'Perfiles de aluminio estructural limpio para reciclaje en Bucaramanga',
     short: 'Perfil de ventana, ollas, rines, culatas y guayas. Limpio se cotiza mejor que contaminado.',
-    metaTitle: 'Compra de Aluminio en Bucaramanga | Gama Metales',
+    metaTitle: 'Compra de Aluminio en Bucaramanga | Chatarrería Gama',
     metaDescription: 'Compra de aluminio en Bucaramanga: perfil, ollas, potes, guaya y rines. Mientras más limpio, mejor se cotiza. Pide el precio del día por WhatsApp.',
     items: [
       'Perfil de ventanería limpio (sin vidrio, caucho ni tornillos)',
@@ -329,7 +329,7 @@ export const MATERIALS: Material[] = [
     image: bateriasImg,
     imageAlt: 'Baterías automotrices usadas de plomo-ácido para reciclaje en Bucaramanga',
     short: 'Baterías de auto, camión, moto y plantas eléctricas. Cotización según tamaño y referencia.',
-    metaTitle: 'Compra de Baterías Usadas en Bucaramanga | Gama Metales',
+    metaTitle: 'Compra de Baterías Usadas en Bucaramanga | Chatarrería Gama',
     metaDescription: 'Compra de baterías usadas en Bucaramanga: de carro, camión, moto y estacionarias. Cotiza por WhatsApp según el tipo de batería y la cantidad.',
     items: [
       'Baterías de automóvil y camioneta (referencias N40, N42, N48, N27, etc.)',

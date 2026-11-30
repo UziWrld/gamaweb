@@ -11,12 +11,12 @@ export interface GalleryItem {
 export const GALLERY: GalleryItem[] = [
   {
     src: fachadaGama,
-    alt: 'Fachada e ingreso vehicular a bodega de Chatarrería Gama Metales en Carrera 11 # 23-35 Bucaramanga',
+    alt: 'Fachada e ingreso vehicular a bodega de Chatarrería Gama en Carrera 11 # 23-35 Bucaramanga',
     label: 'Fachada e ingreso vehicular',
   },
   {
     src: bodegaInterior,
-    alt: 'Patio interior techado amplio para pesaje y descargue seguro en Chatarrería Gama Metales Bucaramanga',
+    alt: 'Patio interior techado amplio para pesaje y descargue seguro en Chatarrería Gama Bucaramanga',
     label: 'Patio interior y descargue bajo techo',
   },
 ];

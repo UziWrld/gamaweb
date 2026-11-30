@@ -7,7 +7,7 @@ export const businessSchema = (siteUrl: string) => ({
   '@type': ['RecyclingCenter', 'LocalBusiness'],
   '@id': `${siteUrl}/#negocio`,
   name: SITE.name,
-  alternateName: ['Chatarrería Gama', `Chatarrería ${SITE.name}`],
+  alternateName: ['Gama Metales', 'Chatarrería Gama Bucaramanga'],
   description: SITE.description,
   slogan: SITE.slogan,
   url: `${siteUrl}/`,

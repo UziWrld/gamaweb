@@ -16,11 +16,11 @@ export const PAGES = {
     description: 'Compramos chatarra y excedentes de metal a empresas y talleres en Bucaramanga. Pesaje transparente, pago de contado y recolección desde 300 kg.',
   },
   contacto: {
-    title: 'Chatarrería Gama Metales Bucaramanga | Dirección y Horarios',
-    description: 'Chatarrería Gama Metales en la Carrera 11 # 23-35, Bucaramanga. Lunes a viernes 7:00 a. m. a 5:30 p. m. y sábados hasta 1:30 p. m. Escríbenos por WhatsApp.',
+    title: 'Chatarrería Gama Bucaramanga | Dirección y Horarios',
+    description: 'Chatarrería Gama en la Carrera 11 # 23-35, Bucaramanga. Lunes a viernes 7:00 a. m. a 5:30 p. m. y sábados hasta 1:30 p. m. Escríbenos por WhatsApp.',
   },
   notFound: {
-    title: 'Página no encontrada | Gama Metales',
+    title: 'Página no encontrada | Chatarrería Gama',
     description: 'La página que buscas no existe. Consulta los metales que compramos en Bucaramanga o escríbenos por WhatsApp para cotizar tu chatarra.',
   },
 } as const;
