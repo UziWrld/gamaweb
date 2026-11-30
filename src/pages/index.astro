@@ -21,7 +21,7 @@ const interiorPhoto = GALLERY[1];
   <!-- HERO -->
   <section class="hero-bg text-white">
     <div class="container-x grid gap-8 sm:gap-10 py-8 sm:py-16 lg:py-20 lg:grid-cols-[1.2fr_1fr] lg:items-center">
-      <div>
+      <div class="hero-rise">
         <p class="text-xs sm:text-sm font-bold uppercase tracking-widest text-copper-400 mb-3">
           Chatarrería Gama · Cra 11 # 23-35 · Bucaramanga
         </p>
@@ -33,14 +33,14 @@ const interiorPhoto = GALLERY[1];
         </p>
         
         <div class="mt-5 flex flex-wrap items-center gap-3">
-          <a class="btn btn-wa text-sm sm:text-base font-extrabold py-2.5 px-5 shadow-lg shadow-wa/20 transition hover:scale-[1.02] active:scale-[0.98]" href={waLink(generalMessage())} target="_blank" rel="noopener noreferrer">
-            <svg class="h-4 w-4 sm:h-5 sm:w-5 flex-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a class="btn btn-wa text-base font-extrabold py-3 px-5 shadow-lg shadow-wa/25" href={waLink(generalMessage())} target="_blank" rel="noopener noreferrer">
+            <svg class="h-5 w-5 flex-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" />
               <path fill="#25d366" d="M9 7.6c-.3 0-.6.1-.8.4-.5.6-.9 1.3-.5 2.4.6 1.7 2.2 3.5 4 4.4 1.3.6 2 .5 2.7.1.3-.2.7-.6.8-1 .1-.3 0-.5-.2-.6l-1.5-.8c-.2-.1-.4 0-.5.1l-.6.7c-.1.1-.3.2-.5.1-.9-.4-1.9-1.3-2.4-2.2-.1-.2-.1-.4 0-.5l.5-.6c.1-.1.1-.3 0-.5l-.7-1.6c-.1-.2-.3-.3-.5-.3z" />
             </svg>
             <span>Cotizar por WhatsApp</span>
           </a>
-          <a class="btn btn-ghost text-xs sm:text-sm font-bold py-2.5 px-4 border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center gap-1.5" href="#ubicacion">
+          <a class="btn btn-ghost text-sm font-bold py-3 px-4 border-white/20 bg-white/5 hover:bg-white/10 flex items-center gap-1.5" href="#ubicacion">
             <svg class="h-4 w-4 text-copper-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
               <circle cx="12" cy="10" r="3"/>
@@ -57,13 +57,13 @@ const interiorPhoto = GALLERY[1];
       </div>
 
       <!-- Fotografía real de la fachada enfocada en el letrero y portón -->
-      <div class="mt-4 lg:mt-0 flex justify-center">
+      <div class="hero-rise mt-4 lg:mt-0 flex justify-center" style="animation-delay: 80ms;">
         <Image
           src={GALLERY[0].src}
           alt="Fachada e ingreso de Chatarrería Gama en Carrera 11 # 23-35 Bucaramanga"
           widths={[400, 750, 1000]}
           sizes="(min-width: 1024px) 45vw, (min-width: 640px) 75vw, 100vw"
-          class="w-full max-w-[420px] lg:max-w-none aspect-[5/4] object-cover object-[50%_80%] rounded-2xl shadow-2xl"
+          class="w-full max-w-[420px] lg:max-w-none aspect-[5/4] object-cover object-[50%_80%] rounded-2xl shadow-2xl transition-transform duration-500 ease-out hover:-translate-y-0.5"
           loading="eager"
           fetchpriority="high"
         />
@@ -112,7 +112,7 @@ const interiorPhoto = GALLERY[1];
   <!-- BANDA COMPACTA DE GARANTÍAS -->
   <section class="border-b border-slate-200/80 bg-white py-8" aria-label="Garantías de servicio">
     <div class="container-x grid gap-5 md:grid-cols-3">
-      <div class="flex items-start gap-3.5">
+      <div class="flex items-start gap-3.5" data-reveal style="--reveal-delay: 0ms;">
         <div class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-brand-100 text-brand-700">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/>
@@ -128,7 +128,7 @@ const interiorPhoto = GALLERY[1];
         </div>
       </div>
 
-      <div class="flex items-start gap-3.5">
+      <div class="flex items-start gap-3.5" data-reveal style="--reveal-delay: 80ms;">
         <div class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-brand-100 text-brand-700">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect width="20" height="12" x="2" y="6" rx="2"/>
@@ -142,7 +142,7 @@ const interiorPhoto = GALLERY[1];
         </div>
       </div>
 
-      <div class="flex items-start gap-3.5">
+      <div class="flex items-start gap-3.5" data-reveal style="--reveal-delay: 160ms;">
         <div class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-brand-100 text-brand-700">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
@@ -163,7 +163,7 @@ const interiorPhoto = GALLERY[1];
   </section>
 
   <!-- TODOS LOS MATERIALES (grid compacto 2x4 móvil / 4x2 escritorio) -->
-  <section class="container-x py-12" aria-labelledby="materiales">
+  <section class="container-x py-12" aria-labelledby="materiales" data-reveal>
     <div class="flex flex-wrap items-end justify-between gap-4">
       <div class="max-w-2xl">
         <h2 id="materiales" class="text-4xl text-brand-900 sm:text-5xl">Qué metales compramos en Bucaramanga</h2>
@@ -210,8 +210,8 @@ const interiorPhoto = GALLERY[1];
 
   <!-- BODEGA REAL + ENLACE B2B -->
   {interiorPhoto && (
-    <section class="container-x pb-12" aria-labelledby="bodega">
-      <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+    <section class="container-x pb-12" aria-labelledby="bodega" data-reveal>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-shadow duration-300 hover:shadow-md">
         <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div class="lg:col-span-6">
             <div class="overflow-hidden rounded-2xl border border-brand-100 bg-brand-900 shadow-sm flex flex-col">
@@ -272,7 +272,7 @@ const interiorPhoto = GALLERY[1];
 
   <!-- RESEÑAS (solo reseñas reales de Google) -->
   {REVIEWS.length > 0 && (
-    <section class="bg-brand-50 border-y border-slate-200/80 py-14" aria-labelledby="resenas">
+    <section class="bg-brand-50 border-y border-slate-200/80 py-14" aria-labelledby="resenas" data-reveal>
       <div class="container-x">
         <div class="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           <!-- Enlace a reseñas en Google sin usar logo de marca ni cifras fijas que caducan -->
@@ -301,7 +301,7 @@ const interiorPhoto = GALLERY[1];
           <div class="lg:col-span-8 flex flex-col justify-between gap-5">
             <div class="grid gap-5 sm:grid-cols-2 flex-1">
               {REVIEWS.map((r) => (
-                <figure class="flex flex-col justify-between rounded-2xl border border-slate-200 border-l-4 border-l-copper-500 bg-white p-6 shadow-sm">
+                <figure class="flex flex-col justify-between rounded-2xl border border-slate-200 border-l-4 border-l-copper-500 bg-white p-6 shadow-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md">
                   <div>
                     <div class="flex items-center justify-between gap-3">
                       <div class="flex items-center gap-3">
@@ -351,7 +351,7 @@ const interiorPhoto = GALLERY[1];
 
   <!-- UBICACIÓN + FAQ -->
   <section class="container-x grid gap-10 py-14 lg:grid-cols-2" aria-labelledby="ubicacion">
-    <div>
+    <div data-reveal>
       <h2 id="ubicacion" class="text-4xl text-brand-900 sm:text-5xl">Dónde estamos en Bucaramanga</h2>
       <address class="mt-4 not-italic text-lg">
         <p class="font-bold text-brand-900">{SITE.address.street}{SITE.address.neighborhood && ` · Barrio ${SITE.address.neighborhood}`}</p>
@@ -391,7 +391,7 @@ const interiorPhoto = GALLERY[1];
         <span>Abrir ruta</span>
       </a>
     </div>
-    <div>
+    <div data-reveal style="--reveal-delay: 100ms;">
       <h2 class="text-4xl text-brand-900 sm:text-5xl">Preguntas frecuentes</h2>
       <div class="mt-6"><FaqList faqs={HOME_FAQS} /></div>
     </div>

@@ -22,6 +22,11 @@ const props = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <SEO {...props} />
+    <script is:inline>
+      if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('has-reveal');
+      }
+    </script>
     <!-- Google Analytics 4 -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HMGW9R9YL2"></script>
     <script is:inline>
@@ -77,6 +82,30 @@ const props = Astro.props;
           });
         }
       }, { passive: true });
+
+      (function () {
+        var nodes = document.querySelectorAll('[data-reveal]');
+        if (!nodes.length) return;
+        if (!('IntersectionObserver' in window) || !document.documentElement.classList.contains('has-reveal')) {
+          nodes.forEach(function (el) { el.classList.add('is-revealed'); });
+          return;
+        }
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        nodes.forEach(function (el) {
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-revealed');
+          } else {
+            observer.observe(el);
+          }
+        });
+      })();
     </script>
   </body>
 </html>
