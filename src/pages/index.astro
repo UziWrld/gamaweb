@@ -33,7 +33,7 @@ const interiorPhoto = GALLERY[1];
         </p>
         
         <div class="mt-5 flex flex-wrap items-center gap-3">
-          <a class="btn btn-wa text-base font-extrabold py-3 px-5 shadow-lg shadow-wa/25" href={waLink(generalMessage())} target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-wa btn-shimmer text-base font-extrabold py-3 px-5 shadow-lg shadow-wa/25" href={waLink(generalMessage())} target="_blank" rel="noopener noreferrer">
             <svg class="h-5 w-5 flex-none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2z" />
               <path fill="#25d366" d="M9 7.6c-.3 0-.6.1-.8.4-.5.6-.9 1.3-.5 2.4.6 1.7 2.2 3.5 4 4.4 1.3.6 2 .5 2.7.1.3-.2.7-.6.8-1 .1-.3 0-.5-.2-.6l-1.5-.8c-.2-.1-.4 0-.5.1l-.6.7c-.1.1-.3.2-.5.1-.9-.4-1.9-1.3-2.4-2.2-.1-.2-.1-.4 0-.5l.5-.6c.1-.1.1-.3 0-.5l-.7-1.6c-.1-.2-.3-.3-.5-.3z" />
@@ -57,7 +57,7 @@ const interiorPhoto = GALLERY[1];
       </div>
 
       <!-- Fotografía real de la fachada enfocada en el letrero y portón -->
-      <div class="hero-rise mt-4 lg:mt-0 flex justify-center" style="animation-delay: 80ms;">
+      <div class="hero-photo-in mt-4 lg:mt-0 flex justify-center">
         <Image
           src={GALLERY[0].src}
           alt="Fachada e ingreso de Chatarrería Gama en Carrera 11 # 23-35 Bucaramanga"
@@ -163,8 +163,8 @@ const interiorPhoto = GALLERY[1];
   </section>
 
   <!-- TODOS LOS MATERIALES (grid compacto 2x4 móvil / 4x2 escritorio) -->
-  <section class="container-x py-12" aria-labelledby="materiales" data-reveal>
-    <div class="flex flex-wrap items-end justify-between gap-4">
+  <section class="container-x py-12" aria-labelledby="materiales">
+    <div class="flex flex-wrap items-end justify-between gap-4" data-reveal>
       <div class="max-w-2xl">
         <h2 id="materiales" class="text-4xl text-brand-900 sm:text-5xl">Qué metales compramos en Bucaramanga</h2>
         <p class="mt-2 text-ink/80">Toca cualquier material para ver cómo prepararlo o cotízalo directo por WhatsApp.</p>
@@ -175,9 +175,13 @@ const interiorPhoto = GALLERY[1];
     </div>
 
     <div class="mt-7 grid grid-cols-2 gap-3.5 sm:gap-5 lg:grid-cols-4">
-      {MATERIALS.map((m) => <MaterialCard material={m} level="h3" variant="compact" />)}
+      {MATERIALS.map((m, idx) => (
+        <div class="h-full" data-reveal style={`--reveal-delay: ${Math.min(idx * 55, 275)}ms;`}>
+          <MaterialCard material={m} level="h3" variant="compact" />
+        </div>
+      ))}
 
-      <article class="flex h-full flex-col justify-between rounded-2xl border border-brand-800 border-t-4 border-t-copper-500 bg-brand-900 p-3.5 sm:p-4 text-white shadow-sm">
+      <article class="flex h-full flex-col justify-between rounded-2xl border border-brand-800 border-t-4 border-t-copper-500 bg-brand-900 p-3.5 sm:p-4 text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg" data-reveal style="--reveal-delay: 240ms;">
         <div>
           <p class="text-[11px] font-extrabold uppercase tracking-widest text-copper-400">Otros metales</p>
           <h3 class="mt-1.5 text-lg sm:text-xl leading-tight text-white">¿No ves tu material?</h3>
@@ -210,10 +214,10 @@ const interiorPhoto = GALLERY[1];
 
   <!-- BODEGA REAL + ENLACE B2B -->
   {interiorPhoto && (
-    <section class="container-x pb-12" aria-labelledby="bodega" data-reveal>
+    <section class="container-x pb-12" aria-labelledby="bodega">
       <div class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm transition-shadow duration-300 hover:shadow-md">
         <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
-          <div class="lg:col-span-6">
+          <div class="lg:col-span-6" data-reveal="left">
             <div class="overflow-hidden rounded-2xl border border-brand-100 bg-brand-900 shadow-sm flex flex-col">
               <Image
                 src={interiorPhoto.src}
@@ -229,7 +233,7 @@ const interiorPhoto = GALLERY[1];
               </div>
             </div>
           </div>
-          <div class="lg:col-span-6">
+          <div class="lg:col-span-6" data-reveal="right" style="--reveal-delay: 80ms;">
             <p class="text-xs font-extrabold uppercase tracking-widest text-brand-700">
               Instalaciones en Bucaramanga
             </p>
@@ -272,11 +276,11 @@ const interiorPhoto = GALLERY[1];
 
   <!-- RESEÑAS (solo reseñas reales de Google) -->
   {REVIEWS.length > 0 && (
-    <section class="bg-brand-50 border-y border-slate-200/80 py-14" aria-labelledby="resenas" data-reveal>
+    <section class="bg-brand-50 border-y border-slate-200/80 py-14" aria-labelledby="resenas">
       <div class="container-x">
         <div class="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           <!-- Enlace a reseñas en Google sin usar logo de marca ni cifras fijas que caducan -->
-          <div class="lg:col-span-4 flex flex-col justify-between rounded-2xl bg-brand-950 p-7 text-white border-t-4 border-t-copper-500 shadow-lg">
+          <div class="lg:col-span-4 flex flex-col justify-between rounded-2xl bg-brand-950 p-7 text-white border-t-4 border-t-copper-500 shadow-lg" data-reveal>
             <div>
               <p class="text-xs font-extrabold uppercase tracking-widest text-copper-400">
                 Reseñas en Google
@@ -300,8 +304,8 @@ const interiorPhoto = GALLERY[1];
           <!-- Testimonios reales -->
           <div class="lg:col-span-8 flex flex-col justify-between gap-5">
             <div class="grid gap-5 sm:grid-cols-2 flex-1">
-              {REVIEWS.map((r) => (
-                <figure class="flex flex-col justify-between rounded-2xl border border-slate-200 border-l-4 border-l-copper-500 bg-white p-6 shadow-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md">
+              {REVIEWS.map((r, idx) => (
+                <figure class="flex flex-col justify-between rounded-2xl border border-slate-200 border-l-4 border-l-copper-500 bg-white p-6 shadow-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md" data-reveal style={`--reveal-delay: ${(idx + 1) * 90}ms;`}>
                   <div>
                     <div class="flex items-center justify-between gap-3">
                       <div class="flex items-center gap-3">
