@@ -1,4 +1,4 @@
-// reviews.ts: copia SOLO reseñas reales de tu perfil de Google (con su autor).
+// reviews.ts: copia opiniones reales de tu perfil de Google (sin mostrar nombres personales).
 export interface Review {
   author: string;
   text: string;
@@ -8,13 +8,13 @@ export interface Review {
 
 export const REVIEWS: Review[] = [
   {
-    author: 'Valeria',
+    author: 'Cliente verificado',
     text: 'Muy buena atención y buenos precios.',
     rating: 5,
     date: 'Reseña en Google',
   },
   {
-    author: 'Kevin Torres',
+    author: 'Vendedor local',
     text: 'Buena atención, pesaje correcto.',
     rating: 5,
     date: 'Reseña en Google',

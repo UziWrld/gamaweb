@@ -305,12 +305,14 @@ const interiorPhoto = GALLERY[1];
                   <div>
                     <div class="flex items-center justify-between gap-3">
                       <div class="flex items-center gap-3">
-                        <div class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-brand-900 font-display text-xl font-extrabold text-copper-400" aria-hidden="true">
-                          {r.author.charAt(0).toUpperCase()}
+                        <div class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-brand-900 text-copper-400" aria-hidden="true">
+                          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" />
+                          </svg>
                         </div>
                         <div>
                           <p class="text-sm font-bold text-brand-950 leading-tight">{r.author}</p>
-                          <p class="text-xs text-ink/60">Opinión en Google</p>
+                          <p class="text-xs text-ink/60">Bucaramanga</p>
                         </div>
                       </div>
                       <span class="text-sm tracking-wider text-copper-500" aria-label={`${r.rating} de 5 estrellas`}>
