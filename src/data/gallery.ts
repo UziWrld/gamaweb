@@ -11,7 +11,7 @@ export interface GalleryItem {
 export const GALLERY: GalleryItem[] = [
   {
     src: fachadaGama,
-    alt: 'Fachada e ingreso vehicular a bodega de Chatarrería Gama en Carrera 11 # 23-35 Bucaramanga',
+    alt: 'Fachada e ingreso vehicular a bodega de Chatarrería Gama (letrero Chatarreria Gama) en Carrera 11 # 23-35, barrio Girardot, Bucaramanga',
     label: 'Fachada e ingreso vehicular',
   },
   {

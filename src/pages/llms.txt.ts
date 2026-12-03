@@ -7,12 +7,12 @@ export const GET: APIRoute = ({ site }) => {
   const phones = SITE.phones.map((p) => `${p.display} (${p.e164})`).join(' · ');
   const hours = SITE.hours.map((h) => `${h.label}: ${h.display}`).join('; ');
 
-  const body = `# ${SITE.name}: compra de chatarra y reciclaje de metales en ${SITE.city}
+  const body = `# ${SITE.name} (Chatarreria Gama): compra de chatarra y reciclaje de metales en ${SITE.city}
 
-> ${SITE.name} es un centro de acopio y reciclaje de metales en ${SITE.city}, ${SITE.region} (Colombia) con más de ${SITE.yearsOfExperience} años de servicio. Compra cobre, bronce, aluminio, hierro, acero, plomo, baterías, radiadores, rines y electrodomésticos. Cotiza por WhatsApp y hace recolección a domicilio desde ${SITE.pickup.minKg} kg.
+> ${SITE.name} (también buscada como Chatarreria Gama o Recuperadora Gama) es un centro de acopio, depósito y compraventa de chatarra y metales en el barrio ${SITE.address.neighborhood}, cerca al Centro de ${SITE.city}, ${SITE.region} (Colombia), con más de ${SITE.yearsOfExperience} años de servicio. Compra cobre, cableado, bronce, radiadores, aluminio, rines, hierro, varilla, acero inoxidable, plomo, antimonio, baterías, motores eléctricos y electrodomésticos dañados. Cotiza por WhatsApp y hace recolección a domicilio desde ${SITE.pickup.minKg} kg.
 
 ## Datos del negocio
-- Dirección: ${SITE.address.street}, ${SITE.city}, ${SITE.region}, Colombia
+- Dirección: ${SITE.address.street}, barrio ${SITE.address.neighborhood} (cerca al Centro), ${SITE.city}, ${SITE.region}, Colombia
 - WhatsApp y teléfonos: ${phones}
 - Horario: ${hours}. ${SITE.closedNote}
 - Cobertura de recolección: ${SITE.pickup.zones.join(', ')} (desde ${SITE.pickup.minKg} kg; ${SITE.pickup.noFreightNote.replace(/\.$/, '').toLowerCase()})
